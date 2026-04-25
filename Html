@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aster MIMS - Pioneering Healthcare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --aster-blue: #00548b;
+            --aster-teal: #00a651;
+        }
+        .text-aster-blue { color: var(--aster-blue); }
+        .bg-aster-blue { background-color: var(--aster-blue); }
+        .bg-aster-teal { background-color: var(--aster-teal); }
+        .border-aster-teal { border-color: var(--aster-teal); }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased">
+
+    <header class="sticky top-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="text-2xl font-bold text-aster-blue">Aster <span class="text-aster-teal font-light">MIMS</span></div>
+            </div>
+            
+            <nav class="hidden lg:flex space-x-6 text-sm font-medium uppercase tracking-wide">
+                <a href="#" class="text-aster-blue border-b-2 border-aster-teal">Home</a>
+                <a href="#" class="hover:text-aster-teal">About Us</a>
+                <a href="#" class="hover:text-aster-teal">Research</a>
+                <a href="#" class="hover:text-aster-teal">International Patients</a>
+                <a href="#" class="hover:text-aster-teal">Health Packages</a>
+            </nav>
+
+            <div class="flex items-center space-x-4">
+                <i class="fa-solid fa-magnifying-glass text-gray-500 cursor-pointer"></i>
+                <button class="bg-aster-blue text-white px-4 py-2 rounded text-sm font-bold hidden sm:block">BOOK AN APPOINTMENT</button>
+                <button class="lg:hidden text-aster-blue text-2xl"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-blue-50 py-16 lg:py-32 overflow-hidden">
+        <div class="container mx-auto px-4 grid lg:grid-cols-2 gap-8 items-center">
+            <div class="z-10">
+                <h1 class="text-4xl lg:text-6xl font-bold text-aster-blue leading-tight mb-6">
+                    Pioneering <br> Tomorrow's <br> <span class="text-aster-teal">Healthcare, Today</span>
+                </h1>
+                <button class="bg-aster-teal text-white px-8 py-3 rounded-full font-bold hover:bg-opacity-90 transition">
+                    KNOW MORE <i class="fa-solid fa-chevron-right ml-2 text-xs"></i>
+                </button>
+            </div>
+            <div class="relative hidden lg:block">
+                <div class="w-full h-96 bg-gray-200 rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1000" alt="Medical Team" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container mx-auto px-4 -mt-8 relative z-20">
+        <div class="bg-white p-6 shadow-xl rounded-lg flex flex-col md:flex-row gap-4">
+            <input type="text" placeholder="Search Specialty" class="flex-1 border p-3 rounded">
+            <input type="text" placeholder="Search Doctor" class="flex-1 border p-3 rounded">
+            <button class="bg-aster-blue text-white px-10 py-3 rounded font-bold">SEARCH</button>
+        </div>
+    </section>
+
+    <section class="py-16 container mx-auto px-4">
+        <div class="max-w-4xl">
+            <h2 class="text-3xl font-bold text-aster-blue mb-6">We'll Treat You Well</h2>
+            <p class="text-gray-600 leading-relaxed mb-8">
+                Malabar Institute of Medical Sciences Ltd (MIMS), the well-acclaimed health enterprise and one of the leading healthcare systems in Malabar, assures comprehensive healthcare services with a global standard. The 600-bedded multispecialty hospital is renowned for its medical expertise and nursing care.
+            </p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="flex items-center space-x-4 border-l-4 border-aster-teal pl-4">
+                    <span class="text-4xl font-bold text-aster-blue">4.7</span>
+                    <div>
+                        <p class="font-bold">Google Ratings</p>
+                        <p class="text-xs text-gray-500">Based on patient feedback and dedication.</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4 border-l-4 border-aster-teal pl-4">
+                    <span class="text-4xl font-bold text-aster-blue">84%</span>
+                    <div>
+                        <p class="font-bold">NPS Score</p>
+                        <p class="text-xs text-gray-500">Highest level of satisfaction for IP & OP patients.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-8 border-b-4 border-transparent hover:border-aster-teal shadow-sm transition">
+                    <h3 class="text-xl font-bold text-aster-blue mb-4">Minimal Access Robotics</h3>
+                    <p class="text-sm text-gray-500 mb-6">The best in North Kerala with advanced robotic surgical systems.</p>
+                    <a href="#" class="text-aster-teal font-bold text-sm">KNOW MORE ></a>
+                </div>
+                <div class="bg-white p-8 border-b-4 border-transparent hover:border-aster-teal shadow-sm transition">
+                    <h3 class="text-xl font-bold text-aster-blue mb-4">Smile Train</h3>
+                    <p class="text-sm text-gray-500 mb-6">International organization partner providing free cleft surgeries.</p>
+                    <a href="#" class="text-aster-teal font-bold text-sm">KNOW MORE ></a>
+                </div>
+                <div class="bg-white p-8 border-b-4 border-transparent hover:border-aster-teal shadow-sm transition">
+                    <h3 class="text-xl font-bold text-aster-blue mb-4">Aster @ Home</h3>
+                    <p class="text-sm text-gray-500 mb-6">Care facilities for patients who are unable to visit the hospital.</p>
+                    <a href="#" class="text-aster-teal font-bold text-sm">KNOW MORE ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 container mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold text-aster-blue mb-4">Our Leadership Team</h2>
+        <p class="text-gray-500 max-w-2xl mx-auto mb-12">Our leadership team brings a global perspective, deep industry knowledge, and passion for healthcare.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="group">
+                <div class="w-48 h-48 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden border-4 border-white group-hover:border-aster-teal shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                </div>
+                <h4 class="font-bold text-lg">Dr. Sajith Babu TP</h4>
+                <p class="text-sm text-gray-500 uppercase">HOD & Senior Consultant</p>
+            </div>
+            <div class="group">
+                <div class="w-48 h-48 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden border-4 border-white group-hover:border-aster-teal shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1559839734-2b71f1e59816?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                </div>
+                <h4 class="font-bold text-lg">Dr. Sujith V Nayanar</h4>
+                <p class="text-sm text-gray-500 uppercase">Director Consultant</p>
+            </div>
+            <div class="group">
+                <div class="w-48 h-48 bg-gray-200 rounded-full mx-auto mb-4 overflow-hidden border-4 border-white group-hover:border-aster-teal shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                </div>
+                <h4 class="font-bold text-lg">Dr. Jacob P. Alapatt</h4>
+                <p class="text-sm text-gray-500 uppercase">Senior Consultant Neurosurgery</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-100 pt-12 pb-8 border-t border-gray-200">
+        <div class="container mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+            <div>
+                <h5 class="font-bold mb-4 text-aster-blue">Centres of Excellence</h5>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li>Cardiac Sciences</li>
+                    <li>Neuro Sciences</li>
+                    <li>Orthopaedics</li>
+                    <li>Organ Transplant</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-aster-blue">Patient Care</h5>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li>Find a Doctor</li>
+                    <li>Book an Appointment</li>
+                    <li>Medical Value Travel</li>
+                    <li>Health Packages</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-aster-blue">Locations</h5>
+                <ul class="text-sm space-y-2 text-gray-600">
+                    <li>Calicut, Kerala</li>
+                    <li>Kochi, Kerala</li>
+                    <li>Kannur, Kerala</li>
+                    <li>Bangalore, Karnataka</li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-4 text-aster-blue">Follow Us</h5>
+                <div class="flex space-x-4 text-xl text-gray-400">
+                    <i class="fa-brands fa-facebook hover:text-aster-blue cursor-pointer"></i>
+                    <i class="fa-brands fa-instagram hover:text-aster-blue cursor-pointer"></i>
+                    <i class="fa-brands fa-linkedin hover:text-aster-blue cursor-pointer"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mx-auto px-4 border-t border-gray-300 pt-8 text-center">
+            <p class="text-gray-600 font-medium">Design by <span class="text-aster-teal">Devika</span> for educational purpose</p>
+            <p class="text-gray-500 text-sm mt-1">KMCT School of design (interaction department)</p>
+        </div>
+    </footer>
+
+</body>
+</html>
